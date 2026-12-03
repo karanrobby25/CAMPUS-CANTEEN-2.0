@@ -1,0 +1,9 @@
+Order No: 1   Date: 03-12-2026 19:39
+  Cold Coffee x1 = Rs.50.00
+  French Fries x1 = Rs.50.00
+  Veg Fried Rice x1 = Rs.90.00
+  Subtotal: Rs.190.00
+  GST (5%): Rs.9.50
+  Total: Rs.199.50
+  Payment: Cash (pay at the counter)
+--------------------------------

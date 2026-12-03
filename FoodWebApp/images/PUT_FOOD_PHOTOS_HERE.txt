@@ -1,0 +1,1 @@
+Put food photos here. Name each file like the item: veg-burger.jpg, paneer-roll.jpg, masala-dosa.jpg, veg-fried-rice.jpg, veg-pizza.jpg, french-fries.jpg, cold-coffee.jpg, chicken-burger.jpg, egg-roll.jpg, fried-chicken.jpg, chicken-noodles.jpg, chicken-biryani.jpg (png, jpeg or webp also work).
