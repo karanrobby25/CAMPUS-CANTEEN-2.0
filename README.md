@@ -29,3 +29,7 @@ git remote add origin YOUR_REPOSITORY_URL
 git push -u origin main
 
 Result: The Campus Canteen website file is uploaded to your GitHub repository.
+
+-Campus Canteen Food Ordering Website
+
+A simple web-based food ordering system built with pure Java. Users can browse Veg and Non-Veg menu items, add them to cart, place orders using Cash or UPI, and view order history. Includes a basic admin page to manage the menu.
